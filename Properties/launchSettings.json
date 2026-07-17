@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "sqlServerMigration": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
